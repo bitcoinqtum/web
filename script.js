@@ -24,7 +24,7 @@ function init() {
             if (href === '#') return;
             
             const targetId = href.substring(1);
-            if (['welcome', 'introduction', 'techreview', 'qcsc', 'contact'].includes(targetId)) {
+            if (['welcome', 'introduction', 'techreview', 'qcsc', 'paper', 'contact'].includes(targetId)) {
                 e.preventDefault();
                 switchPage(targetId);
                 
@@ -112,7 +112,7 @@ function setupMobileMenu() {
 // Switch between pages
 function switchPage(pageId) {
     // Validate pageId
-    const validPages = ['welcome', 'introduction', 'techreview', 'qcsc', 'contact'];
+    const validPages = ['welcome', 'introduction', 'techreview', 'qcsc', 'paper', 'contact'];
     if (!validPages.includes(pageId)) {
         console.warn(`Invalid page ID: ${pageId}, defaulting to welcome`);
         pageId = 'welcome';
