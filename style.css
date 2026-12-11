@@ -613,3 +613,44 @@ li {
     color: var(--secondary);
     text-decoration: underline;
 }
+
+/* Three Paths section */
+.path-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+.path-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: var(--radius);
+    padding: 1.2rem;
+}
+.path-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.78rem;
+    color: var(--primary);
+    letter-spacing: 0.08em;
+}
+.path-card h3 {
+    margin: 0.35rem 0 0.6rem;
+    font-size: 1rem;
+}
+.path-card p {
+    color: var(--gray-light);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+.highlight {
+    background: rgba(14, 165, 233, 0.08);
+    border-left: 3px solid var(--primary);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    padding: 1rem 1.2rem;
+    margin: 1.5rem 0;
+    color: var(--light);
+}
+.highlight p { margin: 0; }
+@media (max-width: 900px) {
+    .path-grid { grid-template-columns: 1fr; }
+}
