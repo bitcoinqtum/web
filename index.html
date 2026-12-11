@@ -21,7 +21,6 @@
             <ul class="nav-menu">
                 <li><a href="#welcome" class="nav-link active" data-page="welcome">Welcome</a></li>
                 <li><a href="#introduction" class="nav-link" data-page="introduction">Introduction</a></li>
-                <li><a href="#sovereignty" class="nav-link" data-page="sovereignty">Three Paths</a></li>
                 <li><a href="#techreview" class="nav-link" data-page="techreview">Tech Review</a></li>
                 <li><a href="#qcsc" class="nav-link" data-page="qcsc">QCSC</a></li>
                 <li><a href="#paper" class="nav-link" data-page="paper">Paper</a></li>
@@ -57,6 +56,41 @@
                         <h2>BitcoinQ Quantum Computing Project</h2>
                         <p>BitcoinQ is a community-driven quantum computing project with a 5-10 year timeline, aiming to raise 100-500 Bitcoins per year through crowdfunding to develop a quantum computer.</p>
                         
+                        <h3>AI, quantum risk, and old coins</h3>
+                        <p>Artificial intelligence is shortening the distance between quantum theory and engineering — better control, faster error correction, shorter design cycles. For Bitcoin, the exposure is concentrated in the oldest outputs: Satoshi's coins and other inactive P2PK addresses, where the public key has been visible on chain for more than fifteen years.</p>
+                        <p>The community is discussing three broad responses.</p>
+
+                        <div class="path-grid">
+                            <div class="path-card">
+                                <span class="path-num">01</span>
+                                <h3>Respect property sovereignty</h3>
+                                <p>Take no protocol-level action against those addresses. Keep property rights intact and do the technical work: add quantum-resistant signatures and let owners migrate voluntarily.</p>
+                            </div>
+                            <div class="path-card">
+                                <span class="path-num">02</span>
+                                <h3>Confiscation and reset</h3>
+                                <p>Let the coins re-enter circulation and direct them, for example, to miners. A redistribution — not an upgrade.</p>
+                            </div>
+                            <div class="path-card">
+                                <span class="path-num">03</span>
+                                <h3>Freeze or destroy</h3>
+                                <p>Remove the coins from circulation. BIP-361's "sunset" is, in effect, a permanent freeze; economically it is close to a burn.</p>
+                            </div>
+                        </div>
+
+                        <div class="highlight">
+                            <p><i class="fas fa-key"></i> <strong>If you choose the first path, BitcoinQ is not optional.</strong> Respecting property while upgrading roughly four million P2PK addresses requires the community to own a credible quantum capability — to derive and migrate keys, to verify the work, and to do it without renting the capability from a state or a single vendor.</p>
+                        </div>
+
+                        <h3>Why path one implies BitcoinQ</h3>
+                        <ul>
+                            <li><strong>Migration is a quantum task.</strong> A new signature scheme does not move old coins by itself; keys must be derived, tested and verified at scale.</li>
+                            <li><strong>Independence.</strong> If the upgrade depends on the same institutions whose timelines the community is trying to survive, "sovereignty" is only nominal.</li>
+                            <li><strong>Shared infrastructure.</strong> The same machine that migrates keys also strengthens verification, research and the ability to audit the upgrade.</li>
+                        </ul>
+
+                        <p style="margin-top:1.5rem;color:var(--gray);font-size:.9rem;">This is an open debate, not consensus. The three paths are not agreed policy, the figures are contested, and BIP-361 is a proposal, not a network rule.</p>
+
                         <h3>Project Goal</h3>
                         <p>The primary goal is to upgrade approximately 4 million old Bitcoin addresses using P2PK (direct public key) to quantum-resistant addresses.</p>
                         
@@ -86,50 +120,6 @@
                         <i class="fas fa-shield-alt"></i>
                         <h4>Bitcoins to be protected</h4>
                         <p>~4 million</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Three Paths / Sovereignty Page -->
-        <section id="sovereignty" class="page">
-            <div class="intro-container">
-                <h1><i class="fas fa-scale-balanced"></i> Satoshi's Coins &amp; Three Paths</h1>
-                <div class="content-card">
-                    <div class="readme-content">
-                        <p>Artificial intelligence is shortening the distance between quantum theory and engineering — better control, faster error correction, shorter design cycles. For Bitcoin, the exposure is concentrated in the oldest outputs: Satoshi's coins and other inactive P2PK addresses, where the public key has been visible on chain for more than fifteen years.</p>
-                        <p>The community is discussing three broad responses.</p>
-
-                        <div class="path-grid">
-                            <div class="path-card">
-                                <span class="path-num">01</span>
-                                <h3>Respect property sovereignty</h3>
-                                <p>Take no protocol-level action against those addresses. Keep property rights intact and do the technical work: add quantum-resistant signatures and let owners migrate voluntarily.</p>
-                            </div>
-                            <div class="path-card">
-                                <span class="path-num">02</span>
-                                <h3>Confiscation and reset</h3>
-                                <p>Let the coins re-enter circulation and direct them, for example, to miners. A redistribution — not an upgrade.</p>
-                            </div>
-                            <div class="path-card">
-                                <span class="path-num">03</span>
-                                <h3>Freeze or destroy</h3>
-                                <p>Remove the coins from circulation. BIP-361's "sunset" is, in effect, a permanent freeze; economically it is close to a burn.</p>
-                            </div>
-                        </div>
-
-                        <div class="highlight">
-                            <p><i class="fas fa-key"></i> <strong>If you choose the first path, BitcoinQ is not optional.</strong> Respecting property while upgrading roughly four million P2PK addresses requires the community to own a credible quantum capability — to derive and migrate keys, to verify the work, and to do it without renting the capability from a state or a single vendor.</p>
-                        </div>
-
-                        <h2>Why path one implies BitcoinQ</h2>
-                        <ul>
-                            <li><strong>Migration is a quantum task.</strong> A new signature scheme does not move old coins by itself; keys must be derived, tested and verified at scale.</li>
-                            <li><strong>Independence.</strong> If the upgrade depends on the same institutions whose timelines the community is trying to survive, "sovereignty" is only nominal.</li>
-                            <li><strong>Shared infrastructure.</strong> The same machine that migrates keys also strengthens verification, research and the ability to audit the upgrade.</li>
-                        </ul>
-
-                        <p style="margin-top:1.5rem;color:var(--gray);font-size:.9rem;">This page summarizes an open debate, not consensus. The three paths are not agreed policy, the figures are contested, and BIP-361 is a proposal, not a network rule.</p>
                     </div>
                 </div>
             </div>
